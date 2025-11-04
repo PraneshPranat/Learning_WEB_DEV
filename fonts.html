@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>fonts</title>
+
+     <!-- importing font using link -->
+
+     <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+          rel="stylesheet"> -->
+
+     <style>
+          /* importig form using css style tag */
+          @import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+          p {
+                 font-family: "Lobster Two", sans-serif;
+                 font-size: 60px;
+                 font-style: italic;
+                 /* to change the spaceing between sentences  */
+                  line-height: 1.1;
+               /* to change the space between letters  */
+                  letter-spacing: 2px;
+                 
+               /* fall back fonts are the  fonts other than segoe */
+          }
+          h1{
+               font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+               /* to make font italic */
+               font-style: italic;
+               /* to make font bold */
+               font-weight: 900; 
+
+               text-decoration: underline;
+
+          }
+          .lorem{
+               border: 2px solid red;
+               width: 50px;
+               overflow: hidden;
+               text-overflow: ellipsis;
+               word-break: break-all;
+          }
+          h2{
+               text-transform: uppercase;
+               text-decoration: underline;
+               text-decoration-color: blue;
+               text-align: center;
+               text-decoration-style:dotted;
+               text-decoration-thickness: 10px;
+               /* text-indent: 40px; */
+               text-overflow: clip;
+          }
+     </style>
+</head>
+<body>
+     <div>
+     
+          <h1>fonts</h1>
+          <h2>kaisa hai </h2>
+          <!-- <p>this is a videos on font</p> -->
+          <p class="lorem">Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio neque.</p>
+             
+     </div>
+</body>
+</html>

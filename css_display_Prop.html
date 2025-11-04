@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>css displahy property</title>
+     <style>
+          *{
+               margin: 0;
+               padding: 0;
+          }
+          /* using css to make div as inline elment */
+          /* in inline  property top se padding expect nahi karta , margin bhi same behave karegi top se nahi legaegi */
+          /* use inline - block to solve this behaviour */
+          .box {
+
+
+               border: 2px solid rebeccapurple;
+               margin: 20px;
+               padding: 30px;
+               display: block;
+               /* padding-right: 45px; */
+               /* display: inline-block; */
+               /* display: inline-block;
+                */
+               /* dispaly - inline prop prevents width form having an effect  */
+               width: 30vw;
+
+               /* removes the whole part of div content as well its space */
+               /* display: none; */
+               /* this also removes the div content but reserve the space for it */
+               /* visibility: hidden; */
+
+               /* flexbox example
+
+               display: flex;
+               /* to make content center */
+               /* justify-content: center; */  
+
+               /* to make div in one line */
+               /* display: inline-flex; */
+
+               
+          }
+          /* .box1{
+               border: 2px solid black;
+               margin-left: 45px;
+               padding-right: 45px;
+               display: inline;
+          } */
+
+     </style>
+</head>
+<body>
+     <!--div is block element so it will not come in one lien   -->
+     <div class="box">
+           I Am a Box
+     </div>
+     <div class="box"> also a Box</div>
+     <!-- span is a inline element so it will come in one sentence -->
+     <span>
+          i am good 
+     </span>
+     <span>boy
+     </span>
+     
+</body>
+</html>

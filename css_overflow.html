@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>css overflow</title>
+     <style>
+          *{
+               margin: 0;
+               padding: 0;
+          }
+          .box{
+               
+               width: 20vw;
+               height: 10vh;
+               border: 2px solid red;
+               /* to add scroll bar to see overflow content
+               also if it is not overflowing then also scroll bar is added.  */
+               /* overflow:scroll; */
+               /* to make overflow body go hidden */
+               /* overflow: hidden; */
+
+               /* to make overflow visible */
+               /* overflow: visible; */
+
+               /* it is useful in cases where you are unsure that your content will overlfow or not 
+               if it overflows then a scroll bar is added 
+               if not overflows then nothing happens*/
+               /* PREFER USIGN THIS */
+               /* overflow: auto; */
+
+               /* if text overflow happens then give ... sign to show that there still a txt that should appear but it is hidden */
+               /* text-overflow: ellipsis; */
+              
+               /* In CSS, white-space: nowrap; forces text to stay on a single line and prevents it from wrapping to the next line, even if it overflows its container */
+               /* white-space: nowrap; */
+
+               /* overflow: auto; */
+
+               /* givning overflow propert x and y vise */
+               /* overflow-y: scroll;
+               overflow-x: hidden; */
+
+
+               /* shorthand for overflow property in x and y , first is x and then followed by y */
+
+               overflow: auto auto;
+
+          }
+
+     </style>
+</head>
+<body>
+     <div class="box">I am good boyr I Love to write Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus vel laudantium fuga, suscipit tempora error ipsam accusamus cum minima consectetur ducimus saepe libero alias necessitatibus ab beatae rerum mollitia voluptatem cupiditate eligendi quo? Nihil sequi perspiciatis ea, commodi possimus magni dicta itaque cum quos omnis.
+     </div>
+     
+</body>
+</html>

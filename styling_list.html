@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>styling list</title>
+     <style>
+          *{
+               margin: 0;
+               padding: 0;
+          }
+          /* .list{
+               list-style: decimal;
+
+          } *
+           /* we apply display flex in ul method
+           as ul is a container of all li */
+
+           nav ul li{
+               padding: 23px;
+
+               box-sizing: border-box;
+               background-color: plum;
+               /* marker is out of list item */
+               list-style-type: "🥱";
+               /* to shift marker inside use list style position  */
+               list-style-position: inside;
+               border: 2px solid red;
+               /* syntax to  do all 3 steps in one go*/
+               /* list-style: disc inside  url("https://mir-s3-cdn-cf.behance.net/project_modules/source/1abfa455389655.59822ff82373e.gif"); */
+               /* we can also replace it with image */
+               /* list-style-image: ; */
+
+           }
+
+     </style>
+     
+</head>
+<body>
+     <nav>
+          <!-- mostly uses in navbar
+           li has display prop is list-item , every li has one marker -->
+           <p>
+
+                <ul class="list">
+                     <li>home</li>
+                     <li>about</li>
+                     <li>contact</li>
+                     <li>gallary</li>
+                     <li>share</li>
+                </ul>
+           </p>
+          
+     </nav>
+     
+</body>
+</html>

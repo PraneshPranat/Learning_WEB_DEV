@@ -1,0 +1,65 @@
+<!--  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>sizing Unit</title>
+     <style>
+          *{
+               margin: 0;
+               padding: 0;
+          }
+          /* root element */
+          html{
+               font-size: 16px;
+          }
+
+          .box{
+               border: 2px solid red;
+               box-sizing: border-box;
+               /* left aur right se margin automatically lagegi , apply to only to block level element , eg - div not span*/
+               margin:  23px auto;
+               width: 80vw;
+          }
+          .container{
+               border: 2px solid red;
+               box-sizing: border-box;
+               /* height: 80vh; */
+               /* setting min height for the div */
+               min-height: 80vh;
+               margin:  23px auto;
+               width: 80vw;
+               /* font-size: 22px; */
+
+          }
+          .container p{
+               font-size: 2rem;
+               width: 50%;
+          }
+
+          .mycont {
+               background-color: black;
+               box-sizing: border-box;
+               margin: auto;
+               color: yellow;
+               font-size: 22px;
+               width: 80vw;
+          }
+
+
+     </style>
+</head>
+<body>
+     <div class="box">this is a box</div>
+     <div class="container">
+          <p>
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis quod qui cumque non sint aut iste ipsa recusandae, deserunt mollitia iusto natus deleniti architecto.
+               
+          </p>
+     </div>
+     <div class="mycont">
+          I am another container 
+     </div>
+</body>
+</html>

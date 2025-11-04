@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     <style>
+          /* element selector
+          div{
+
+               /* background-color: red; */
+          /* } */ */
+          /* class selectro */
+          .red {
+               background-color: red;
+          }
+          /* id selector */
+          #green {
+               background-color: green;
+          }
+          /* child selector */
+          div > p{
+               color: blue;
+               background-color: black;
+          }
+          /* descendant selector */
+          div p{
+               color: aliceblue;
+               background-color: burlywood  ;
+          }
+          /* universal selector */
+          * {
+               margin: 0;
+               padding: 0;
+          }
+          /* pseudo selector */
+          a:visited {
+               color: black;
+          }
+          a:link{
+               color: aqua;
+          }
+          a:active 
+          {
+               background-color: red;
+          }
+          a:hover
+          {
+               background-color: blue;
+          }
+          /* :nth-child(2) selects the second child, :nth-child(odd) selects all odd children
+                              li:nth-child(even) {
+                    background-color: #f1f1f1;
+                    }
+          */
+          p:first-child
+          {
+               background-color: pink;
+          }
+
+     </style>
+</head>
+<body>    
+     <main class="one">
+
+          <p>i am first</p>
+          
+          <p>I Am second</p>
+     </main>
+
+    <div class="red">
+          I am a div
+     </div>
+
+     <div id="green">
+          i am also a div
+          <span>
+
+         <p>hello i am oracle inside div</p>
+          </span>
+     </div>
+     <a href="http://www.googe.com">go to google</a>
+     
+</body>
+</html>

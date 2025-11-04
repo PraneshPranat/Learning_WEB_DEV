@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>css selector</title>
+    <style>
+      /* element selector*/
+      div {
+      }
+      /*class selector */
+      .red {
+        background-color: red;
+      }
+      /* id selector */
+      #green {
+        background-color: yellow;
+      }
+
+      /* child selector */
+      div > p {
+        color: blue;
+        background-color: brown;
+      }
+
+      /* descenedent selector */
+      div p {
+        color: aqua;
+        background-color: maroon;
+      }
+      /* universal selector */
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      /* pseudo selector */
+      a:visited {
+        color: red;
+      }
+
+      a:link {
+        color: green;
+      }
+
+      a:active {
+        background-color: blue;
+      }
+
+      a:hover {
+        background-color: aqua;
+      }
+
+      P:first-child {
+        background-color: purple;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>1st</p>
+      <p>2nd</p>
+    </main>
+    <div class="red">
+      I am a Div
+      <article>
+        <p>say na say na</p>
+      </article>
+      <p>bblue brown</p>
+    </div>
+    <div id="green">
+      hwllo
+      <p>hellooo hi</p>
+      <a
+        href="https://www.youtube.com/watch?v=1cEG1T8beO4&list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w&index=17"
+        >go to google</a
+      >
+      <a href="https://www.youtube.com/">hello bhai</a>
+    </div>
+  </body>
+</html>
